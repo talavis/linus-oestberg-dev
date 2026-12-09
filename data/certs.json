@@ -91,15 +91,9 @@
       "tags": ["SUSE", "Rancher", "Kubernetes"]
     },
     {
-      "name": "Neuvector Deployment Specialist",
-      "img": "scds_neuvector.png",
-      "url": "https://badges.suse.com/c2f7e871-3238-4361-8ef5-1ce277257f12",
-      "tags": ["SUSE", "Neuvector", "Kubernetes", "Security"]
-    },
-    {
-      "name": "Neuvector Administrator",
-      "img": "sca_neuvector.png",
-      "url": "https://badges.suse.com/1f6a1737-0a5d-4b2c-ad91-8ed1b1455753",
+      "name": "Suse Security Administrator",
+      "img": "sca_security.png",
+      "url": "https://badges.suse.com/d777c2dd-9467-4eec-8a6a-d78027148aa3",
       "tags": ["SUSE", "Neuvector", "Kubernetes", "Security"]
     },
     {
