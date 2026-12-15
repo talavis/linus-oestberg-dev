@@ -94,31 +94,37 @@
       "name": "Suse Security Administrator",
       "img": "sca_security.png",
       "url": "https://badges.suse.com/d777c2dd-9467-4eec-8a6a-d78027148aa3",
-      "tags": ["SUSE", "Neuvector", "Kubernetes", "Security"]
+      "tags": ["SUSE", "Neuvector", "Kubernetes", "Security", "Rancher"]
     },
     {
       "name": "Longhorn Administrator",
       "img": "sca_longhorn.png",
       "url": "https://badges.suse.com/9f9ff712-0315-44ed-bc5e-d1559c8af984",
-      "tags": ["SUSE", "Longhorn", "Kubernetes"]
+      "tags": ["SUSE", "Longhorn", "Kubernetes", "Rancher"]
     },
     {
       "name": "SUSE Edge Deployment Specialist",
       "img": "scds_edge.png",
       "url": "https://badges.suse.com/83339f3e-3ba3-4d19-8743-971aa5832790",
-      "tags": ["SUSE", "Edge", "Kubernetes"]
+      "tags": ["SUSE", "Edge", "Kubernetes", "Rancher"]
     },
     {
       "name": "SUSE AI Deployment Specialist",
       "img": "scds_ai.png",
       "url": "https://badges.suse.com/0e29343d-7738-46bf-9db3-50be26c085d7",
-      "tags": ["SUSE", "AI", "Kubernetes"]
+      "tags": ["SUSE", "AI", "Kubernetes", "Rancher"]
     },
     {
       "name": "SCA in SUSE Observability",
       "img": "sca_observability.png",
       "url": "https://badges.suse.com/20628c77-aff8-4fc5-b679-5319d5566225",
-      "tags": ["SUSE", "Observability", "Kubernetes"]
+      "tags": ["SUSE", "Observability", "Kubernetes", "Rancher"]
+    },
+    {
+      "name": "SCA in SUSE Virtualization",
+      "img": "sca_virtualization.png",
+      "url": "https://badges.suse.com/657d03cc-936f-409b-be17-cf8af211d7b5",
+      "tags": ["SUSE", "Virualization", "Kubernetes", "Rancher", "Harvester"]
     },
     {
       "name": "SCDS in SUSE Multi-Linux Manager",
